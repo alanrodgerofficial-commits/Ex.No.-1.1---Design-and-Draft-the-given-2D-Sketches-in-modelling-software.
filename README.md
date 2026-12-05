@@ -127,8 +127,7 @@ After finishing the sketch switch to drawing mode to plot the sketch in ISO stan
 
 ## OUTPUT
 
-<img width="1021" height="703" alt="image" src="https://github.com/user-attachments/assets/a55516da-5080-4953-b585-6d64336a3e69" />
-
+<img width="1023" height="716" alt="image" src="https://github.com/user-attachments/assets/6f6c9761-2d11-4a8e-ad8d-827eb4a49638" />
 
 
 ## RESULT
