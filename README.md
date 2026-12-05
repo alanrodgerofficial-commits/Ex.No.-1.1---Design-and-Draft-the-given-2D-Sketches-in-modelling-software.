@@ -1,5 +1,5 @@
 # Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
-## DATE: 01/10/2026
+## DATE: 05/10/2026
 ## NAME: Alan Rodger A
 ## REFERENCE No.: 26014503
 
@@ -127,7 +127,8 @@ After finishing the sketch switch to drawing mode to plot the sketch in ISO stan
 
 ## OUTPUT
 
-<img width="1497" height="1051" alt="Technical Engineering Drawing Title Block" src="https://github.com/user-attachments/assets/c24d263c-ae3c-4a01-bd89-06824891b05d" />
+<img width="1021" height="703" alt="image" src="https://github.com/user-attachments/assets/a55516da-5080-4953-b585-6d64336a3e69" />
+
 
 
 ## RESULT
